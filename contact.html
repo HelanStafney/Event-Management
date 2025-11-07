@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="con.png" type="image/x-icon" />
+    <title>Contact Us - Zyro Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* General Styles */
+body {
+    font-family: 'Poppins', sans-serif; /* Modern, unique font style */
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+}
+
+
+/* Registration Form */
+.registration-form {
+    max-width: 600px;
+    margin: 30px auto;
+    background: linear-gradient(45deg, #615e5e, #aca8a8); /* Subtle grey gradient for form */
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+.registration-form label {
+    display: block;
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 5px;
+    color: #000; /* Black font color */
+    font-weight: bold; 
+}
+.registration-form input, .registration-form select, .registration-form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.1);
+}
+.registration-form input[type="range"] {
+    width: calc(100% - 60px); /* Adjust width for range slider */
+    margin-right: 10px;
+}
+.registration-form button {
+    background: linear-gradient(45deg, #7fff5f, #9ae906);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+.registration-form button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #feb47b, #ff7e5f);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .description-box, .greeting-box, .registration-form {
+        width: 90%;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+       
+        <div class="nav-content">
+            <div class="logo">ZYRO EVENTS</div>
+            <button class="theme-toggle" id="themeToggle">🌙</button>
+            <div class="menu-toggle" id="menuToggle">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    
+    </nav>
+
+    <main class="contact-page">
+        <section class="contact-hero">
+            <div class="contact-hero-content" data-aos="fade-up">
+                <h1>Get In Touch</h1>
+                <p>Let's Create Something Extraordinary Together</p>
+            </div>
+        </section>
+
+        <section class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <h2>Contact Information</h2>
+                <div class="info-items">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>123 Event Street, Chennai, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@zyroevents.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form-container" data-aos="fade-left">
+                <form class="registration-form" action="http://localhost:8080/event/register"method="post">
+                    <!-- Customer Name -->
+                    <label for="customerName">Full Name:</label>
+                    <input type="text" id="customerName" name="Name" required placeholder="Enter your full name">
+                    <label for="email">Email address:</label>
+                    <input type="text" id="email" name="Email" required placeholder="Enter your email Id ">
+                     <!-- City -->
+                     <label for="city">City:</label>
+                     <select id="city" name="Place" required>
+                        <option value="">Select Location</option>
+                        <option value="Chennai">Chennai</option>
+                        <option value="Coimbatore">Coimbatore</option>
+                        <option value="Madurai">Madurai</option>
+                        <option value="Salem">Salem</option>
+                        <option value="Trichy">Trichy</option>
+                        <option value="Tirunelveli">Tirunelveli</option>
+                        <option value="Vellore">Vellore</option>
+                        <option value="Thanjavur">Thanjavur</option>
+                        <option value="Tuticorin">Tuticorin</option>
+                        <option value="Kanniyakumari">Kanniyakumari</option>
+                        <option value="Theni">Theni</option>
+                        <option value="Sivagangai">Sivagangai</option>
+                        <option value="Pondicherry">Pondicherry</option>
+                    </select>
+
+                     
+                    <!-- Phone Number -->
+                    <label for="phoneNumber">Phone Number:</label>
+                    <input type="tel" id="phoneNumber" name="Phone" required placeholder="Enter your phone number">
+            
+                    <!-- Event -->
+                    <label for="event">Select Event:</label>
+                    <select id="eventType" name="EventName" required>
+                        <option value="">Select Event Type</option>
+                        <optgroup label="Wedding Events">
+                            <option value="traditional-wedding">Traditional Wedding</option>
+                            <option value="modern-wedding">Modern Wedding</option>
+                            <option value="destination-wedding">Destination Wedding</option>
+                            <option value="Puberty function">Puberty Function</option>
+
+                        </optgroup>
+                        <optgroup label="Birthday Events">
+                            <option value="kids-birthday">Kids Birthday</option>
+                            <option value="teen-birthday">Teen Birthday</option>
+                            <option value="adult-birthday">Adult Birthday</option>
+                        </optgroup>
+                        <optgroup label="Stage Events">
+                            <option value="concert">Concert Production</option>
+                            <option value="corporate">Corporate Event</option>
+                            <option value="cultural">Cultural Show</option>
+                        </optgroup>
+                    </select>
+
+                    <label for="message">your message:</label>
+                    <input type="text" id="message" name="Message" required placeholder="Enter your thoughts">
+            
+            
+                    
+            
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-button">Register Now</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="map-section" data-aos="fade-up">
+            <h2>Find Us</h2>
+            <div class="map-container">
+                <!-- Replace with your actual Google Maps embed code -->
+                <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Same as other pages -->
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
